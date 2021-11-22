@@ -1,12 +1,11 @@
 Ik ben begonnen met een `npx create-react-app hello-world` command in mijn terminal. Hiierbij kreeg ik een heleboel files die ik nog niet nodig had of begreep, dus heb ik het geminimaliseerd. 
 Ik ben begonnen met de documentatie van [React](https://reactjs.org/docs/) te lezen. Na een tijdje ben ik begonnen om de voorbeelden die zij in de documentatie geven, zelf toe te passen. Ik heb de belangrijkste bevindingen hieronder gezet;
 
-
+#### Components & render()
 
 ```js
 import React from 'react';
 import ReactDOM from 'react-dom';
-
 
 
 function Welcome(props) {
@@ -33,6 +32,32 @@ ReactDOM.render(
   document.getElementById('root')
 );
 
+
+```
+
+#### Maak een klok met React
+
+```js
+function tick() {
+  const element = (
+    <div>
+      <h1>Hello, world!</h1>
+      <h2>It is {new Date().toLocaleTimeString()}.</h2>
+    </div>
+  );
+  ReactDOM.render(
+    element,
+    document.getElementById('root')
+  );
+}
+
+setInterval(tick, 1000);
+
+```
+De klok hierboven werkt naar behoren in de browser doordat de callback functie `setInterval(tick, 1000) ervoor zorgt dat de `render()` functie elke keer opnieuw wordt aangeroepen. Normaal gesproken hoort een render() maar één keer aangesproken te worden. Dus heb ik met behulp van de [React documentatie](https://reactjs.org/docs/state-and-lifecycle.html) deze code omgebouwd naar een goed werkende en herbruikbare component.
+
+Je begint met het maken van een nieuwe component en zet hierin de bovenstaande code:
+```js
 
 ```
 
