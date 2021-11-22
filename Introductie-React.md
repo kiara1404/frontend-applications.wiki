@@ -134,7 +134,7 @@ ReactDOM.render(
 );
 
 ```
-
+![](https://github.com/kiara1404/frontend-applications/blob/main/klok.gif?raw=true)
 
 
 ### Bronnen
