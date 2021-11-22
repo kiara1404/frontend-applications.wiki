@@ -54,7 +54,7 @@ function tick() {
 setInterval(tick, 1000);
 
 ```
-De klok hierboven werkt naar behoren in de browser doordat de callback functie `setInterval(tick, 1000) ervoor zorgt dat de `render()` functie elke keer opnieuw wordt aangeroepen. Normaal gesproken hoort een render() maar één keer aangesproken te worden. Dus heb ik met behulp van de [React documentatie](https://reactjs.org/docs/state-and-lifecycle.html) deze code omgebouwd naar een goed werkende en herbruikbare component.
+De klok hierboven werkt naar behoren in de browser doordat de callback functie `setInterval(tick, 1000)` ervoor zorgt dat de `render()` functie elke keer opnieuw wordt aangeroepen. Normaal gesproken hoort een render() maar één keer aangesproken te worden. Dus heb ik met behulp van de [React documentatie](https://reactjs.org/docs/state-and-lifecycle.html) deze code omgebouwd naar een goed werkende en herbruikbare component.
 
 Je begint met het maken van een nieuwe component en zet hierin de bovenstaande code:
 ```js
