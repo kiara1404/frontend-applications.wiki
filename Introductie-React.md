@@ -94,8 +94,50 @@ Om ervoor te zorgen dat dit lukt moet je dus een `state` toevoegen aan de `Clock
 4. Replace props with this.props in the render() body.
 5. Delete the remaining empty function declaration.
 ```
+```js
+class Clock extends React.Component { // hier heb je Clock een class gemaakt
+  constructor(props) { // bij een class kan je één constructor gebruiken
+    super(props);
+    this.state = { date: new Date() };
+  }
+
+// dezez functie zorgt ervoor dat
+  componentDidMount() {
+    this.timerID = setInterval(
+      () => this.tick(),
+      1000
+    );
+  }
+  componentWillUnmount() {
+    clearInterval(this.timerID);
+  }
+
+  tick() {
+    this.setState({
+      date: new Date()
+    })
+  }
+
+  render() {
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>It is {this.state.date.toLocaleTimeString()}.</h2>
+      </div>
+    );
+  }
+}
+
+ReactDOM.render(
+  <Clock />,
+  document.getElementById('root')
+);
+
+```
 
 
 
 ### Bronnen
 https://reactjs.org/docs/components-and-props.html    
+https://reactjs.org/docs/state-and-lifecycle.html     
+https://learn.co/lessons/react-component-mounting-and-unmounting    
