@@ -76,7 +76,26 @@ function Clock(props) {
 
 setInterval(tick, 1000)
 ```
-Met het voorbeeld hierboven houdt je wel hetzelfde probleem als eerst; door de setInterval() wordt de render() functie elke keer opnieuw aangeroepen.
+Met het voorbeeld hierboven houdt je wel hetzelfde probleem als eerst; door de setInterval() wordt de render() functie elke keer opnieuw aangeroepen. Ook wil je dat update van de UI (de render() functie) een deel uitmaakt van de Clock component. Je wil de code hieronder schrijven en ervoor zorgen dat de UI elke seconde ge-update wordt.
+```js
+ReactDOM.render(
+<Clock />,
+document.getElementById('root')
+);
+```
+
+Om ervoor te zorgen dat dit lukt moet je dus een `state` toevoegen aan de `Clock` component. Een state in JavaScript is vergelijkbaar met `props` maar het is private en volledige gecontroleerd bij het component.
+
+#### Converting a Function to a Class:
+``` 
+1. Create an ES6 class, with the same name, that extends React.Component.
+2. Add a single empty method to it called render().
+3. Move the body of the function into the render() method.
+4. Replace props with this.props in the render() body.
+5. Delete the remaining empty function declaration.
+```
+
+
 
 ### Bronnen
 https://reactjs.org/docs/components-and-props.html    
