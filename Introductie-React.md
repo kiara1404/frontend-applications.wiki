@@ -1,7 +1,7 @@
 Ik ben begonnen met een `npx create-react-app hello-world` command in mijn terminal. Hiierbij kreeg ik een heleboel files die ik nog niet nodig had of begreep, dus heb ik het geminimaliseerd. 
 Ik ben begonnen met de documentatie van [React](https://reactjs.org/docs/) te lezen. Na een tijdje ben ik begonnen om de voorbeelden die zij in de documentatie geven, zelf toe te passen. Ik heb de belangrijkste bevindingen hieronder gezet;
 
-#### Components & render()
+### Components & render()
 
 ```js
 import React from 'react';
@@ -35,7 +35,7 @@ ReactDOM.render(
 
 ```
 
-#### Maak een klok met React
+### Maak een klok met React
 
 ```js
 function tick() {
