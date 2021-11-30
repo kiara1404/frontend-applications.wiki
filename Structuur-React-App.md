@@ -18,3 +18,4 @@ Een React applicatie heeft vaak erg veel verschillende componenten. Om ervoor te
 * index.css
 
 `index.js` is dan jouw acces point. Dit is het bestand die aan de browser doorgeeft waar jouw app moet beginnen met renderen. Vanuit daar worden er naar de `imports` gekeken die bovenaan in je bestand staan en gaat op zoek naar die bestanden. Daarom is het zo belangrijk dat alles de goede benaming heeft en op de juiste manier geëxporteerd is. 
+Wanneer je in de terminal `create-react-app` gebruikt, krijg je een boilerplate van een standaard react app, dit maakt je leven al een stuk makkelijker.
