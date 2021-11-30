@@ -2,7 +2,7 @@
 
 
 ### Werken met React     
-[Introductie React]()    
+[Introductie React](https://github.com/kiara1404/frontend-applications/wiki/Introductie-React)    
 [Hooks]()  
 [Classes]()     
 [States]()     
