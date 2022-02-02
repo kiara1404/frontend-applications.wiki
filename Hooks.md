@@ -56,6 +56,14 @@ Binnen mijn applicatie heb ik useEffect gebruikt om data te fetchen.
              }, [])
 ```
 de lege array die je onderaan de code ziet, betekent dat de code alleen bij first load renders. Wanneer je dit leeg laat, wordt de code on every render gerunt.
+
+### Voorbeeld useRef()
+Ik heb in mijn code ook useRef() gebruikt. Dit zorgt ervoor dat er een variabel gecreëerd wordt zodat React weet welk DOM element de d3 content zal bezitten.
+```js
+    const d3Chart = useRef()
+  <svg ref={d3Chart}></svg>
+
+```
 ### Bronnen
 [https://www.youtube.com/watch?v=TNhaISOUy6Q]()     
 [React Hooks](https://reactjs.org/docs/hooks-intro.html)    
