@@ -44,4 +44,5 @@ Hieronder zie je mijn navigatie voor deze applicatie. Het is erg simpel, je gebr
 ```
 
 ### Bronnen
-https://v5.reactrouter.com/web/guides/quick-start
+https://v5.reactrouter.com/web/guides/quick-start     
+https://stackoverflow.com/questions/63124161/attempted-import-error-switch-is-not-exported-from-react-router-dom
