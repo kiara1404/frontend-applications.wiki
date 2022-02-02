@@ -5,7 +5,7 @@ Hooks zijn functies die ervoor zorgen dat je states en lifecycle features kan im
 ## **Waarom hooks?**
 Voorheen moest stateful logic ( data dat verandert binnen de applicatie ) binnen een class constructor gestopt worden. Dit zorgde ervoor dat er een spinnenweb van higher order comonents in elkaar genest werden. Dit was erg onhandig en is uiteindelijk verbeterd met de introductie van Hooks.
 
-## **Voorbeeld**
+## **Voorbeeld useState()**
 In het voorbeeld hieronder zie je dat er twee variabelen worden gemaakt met useState(0). Hiermee bedoelen we dus dat de waarde 0 is. Je kan ook meerdere keren useState() gebruiken binnen een functie. 
 count is 0. Wanneer je deze waarde wil aanpassen, gebruik je setCount, zoals hier beneden. Wanneer de gebruiker klikt, setCount wordt aangeroepen met een nieuwe waarde en React re-renders het component met de nieuwe count waarde.
 ```js
@@ -24,7 +24,38 @@ function Example() {
 }
 ```
 
+### Voorbeeld useEffect()
+> The effect Hook lets you perform side effects in function components.
+Binnen mijn applicatie heb ik useEffect gebruikt om data te fetchen. 
+```js
+    useEffect(() => {
+        const endpoint = 'https://opendata.rdw.nl/resource/r3rs-ibz5.json'
+        let selectedColumn = 'paymentmethod';
+        // Vincent heeft mij geholpen met functie x
+        function x(areacode) {
+            getDataSet(endpoint)
+                .then((data) => {
+                    if (areacode) { data = data.filter(stad => stad.areamanagerid == areacode) }
 
+                    console.log(data)
+
+                    data = filterData(data, selectedColumn)
+                    data = allDataToLowerCase(data)
+                    data = cleanCreditcard(data)
+                    data = cleanPin(data)
+                    data = cleanCash(data)
+                    data = cleanChip(data)
+                    data = cleanEverythingElse(data)
+                    data = countedValues(data)
+                    data = mergeData(data)
+
+                    return data
+
+                })
+               }
+             }, [])
+```
+de lege array die je onderaan de code ziet, betekent dat de code alleen bij first load renders. Wanneer je dit leeg laat, wordt de code on every render gerunt.
 ### Bronnen
 [https://www.youtube.com/watch?v=TNhaISOUy6Q]()     
 [React Hooks](https://reactjs.org/docs/hooks-intro.html)    
