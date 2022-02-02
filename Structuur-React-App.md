@@ -11,7 +11,8 @@ Een React applicatie heeft vaak erg veel verschillende componenten. Om ervoor te
  - Title.js
  - d3Graph.js
  - Footer.js
-* **img folder**
+
+Onderstaande items staan boven de components folder en gelijk aan src
 * App.css
 * App.js
 * index.js
