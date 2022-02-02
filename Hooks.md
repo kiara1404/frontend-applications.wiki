@@ -1,1 +1,31 @@
-hooks
+## Wat zijn hooks?
+Hooks zijn functies die ervoor zorgen dat je states en lifecycle features kan implementeren. De state is een built-in React object dat wordt gebruikt om bepaalde data in op te slaan. Dit kan dus ook veranderen, bijvoorbeeld door een response van een gebruiker pf een system-generated event.
+
+
+## **Waarom hooks?**
+Voorheen moest stateful logic ( data dat verandert binnen de applicatie ) binnen een class constructor gestopt worden. Dit zorgde ervoor dat er een spinnenweb van higher order comonents in elkaar genest werden. Dit was erg onhandig en is uiteindelijk verbeterd met de introductie van Hooks.
+
+## **Voorbeeld**
+In het voorbeeld hieronder zie je dat er twee variabelen worden gemaakt met useState(0). Hiermee bedoelen we dus dat de waarde 0 is. Je kan ook meerdere keren useState() gebruiken binnen een functie. 
+count is 0. Wanneer je deze waarde wil aanpassen, gebruik je setCount, zoals hier beneden. Wanneer de gebruiker klikt, setCount wordt aangeroepen met een nieuwe waarde en React re-renders het component met de nieuwe count waarde.
+```js
+function Example() {
+  // Declare a new state variable, which we'll call "count"
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}
+```
+
+
+### Bronnen
+[https://www.youtube.com/watch?v=TNhaISOUy6Q]()     
+[React Hooks](https://reactjs.org/docs/hooks-intro.html)    
+[State](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state)
