@@ -42,3 +42,6 @@ Hieronder zie je mijn navigatie voor deze applicatie. Het is erg simpel, je gebr
     </ul>
 </div>
 ```
+
+### Bronnen
+https://v5.reactrouter.com/web/guides/quick-start
