@@ -11,7 +11,7 @@
 * #####  [useEffect()](https://github.com/kiara1404/frontend-applications/wiki/Hooks#voorbeeld-useeffect)     
 * #####  [useRef() ](https://github.com/kiara1404/frontend-applications/wiki/Hooks#voorbeeld-useref)    
 
- 🗺️ [Routing in React]()     
+ 🗺️ [Routing in React](https://github.com/kiara1404/frontend-applications/wiki/Routing-in-React)     
 🪜  [Structuur React App](https://github.com/kiara1404/frontend-applications/wiki/Structuur-React-App)      
 
 🤓 [D3 in React]()       
