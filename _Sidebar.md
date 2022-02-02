@@ -6,7 +6,7 @@
 [Hooks](https://github.com/kiara1404/frontend-applications/wiki/Hooks)  
 * #####  [useState()](https://github.com/kiara1404/frontend-applications/wiki/Hooks#voorbeeld-usestate)     
 * #####  [useEffect()](https://github.com/kiara1404/frontend-applications/wiki/Hooks#voorbeeld-useeffect)     
-#####  [useRef() ](https://github.com/kiara1404/frontend-applications/wiki/Hooks#voorbeeld-useref)    
+* #####  [useRef() ](https://github.com/kiara1404/frontend-applications/wiki/Hooks#voorbeeld-useref)    
 
  
 [Structuur React App](https://github.com/kiara1404/frontend-applications/wiki/Structuur-React-App)     
